@@ -35,4 +35,4 @@ class Unit(models.Model):
         ]
 
     def __str__(self):
-        return self.name
+        return self.unit_number
